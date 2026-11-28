@@ -113,6 +113,76 @@ python3 maven_agent.py tools     # list Cotlet.dev tools
 python3 maven_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in Maven
+
+These are real jobs Maven users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in Maven account.
+
+### Applications and waitlist
+
+#### How can ChatGPT or Claude help me review the applications waiting for my next Maven cohort?
+
+Yes. With Cotlet, ChatGPT or Claude opens the Applications tab of your Maven course, lists people not yet accepted or declined with their answers and date, and drafts an accept or decline note for each. Nothing is sent until you say yes.
+
+Ask your agent: "List the people who applied to my next Maven cohort and have not been accepted or declined, with their answers. Draft a note for each. Send nothing."
+
+As an API endpoint: Yes. Save the application list as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to get new applications by email.
+
+#### How can ChatGPT or Claude help me email my Maven waitlist and the people who dropped off at payment?
+
+Yes. With Cotlet, your agent reads the Students tab of your Maven course, counts the waitlisted and dropped-off students and drafts one short email for each group in Emails. Nothing is sent until you say yes.
+
+Ask your agent: "Show me how many people are on my Maven waitlist and how many dropped off at payment, then draft a short email for each group. Do not send."
+
+### Students and sessions
+
+#### How can ChatGPT or Claude put every Maven student into a sheet with enrollment stage and amount paid?
+
+Yes. Maven's Students tab lets you export student lists by status. With Cotlet, your agent reads the Students tab for all your cohorts and gives you one sheet with stage, date and amount paid, so unpaid or incomplete students stand out.
+
+Ask your agent: "Put every student of all my Maven cohorts into one sheet with enrollment stage, date and amount paid, and mark who is unpaid or incomplete."
+
+As an API endpoint: Yes. Save the student read as an endpoint in Cotlet and call it every week from n8n, Make or Zapier to refresh a Google Sheet.
+
+#### How can ChatGPT or Claude find at-risk students in Maven after each session and draft a check-in?
+
+Partly. Maven points you to the Zoom attendance report and chat log for this. With Cotlet, your agent downloads them from Zoom, lists who missed two sessions in a row and who chatted most, and drafts a check-in for each at-risk student. Nothing is sent until you say yes.
+
+Ask your agent: "From the last Zoom session report, list who missed two sessions in a row and who was most active in chat, and draft a check-in for the at-risk ones."
+
+As an API endpoint: Yes. Save the attendance check as an endpoint in Cotlet and call it every week after your session from n8n, Make or Zapier.
+
+#### How can ChatGPT or Claude find new Maven students who have not finished their profile or opened the student portal?
+
+Yes. With Cotlet, your agent reads the Students tab of your Maven course, lists newly enrolled students who have not completed their profile or opened the portal and drafts a short welcome nudge for each. Nothing is sent until you say yes.
+
+Ask your agent: "List my newly enrolled Maven students who have not completed their profile or opened the student portal, and draft a welcome nudge for each."
+
+As an API endpoint: Yes. Save the new-student check as an endpoint in Cotlet and call it every day from n8n, Make or Zapier.
+
+#### How can ChatGPT or Claude post my Maven session recording and write the announcement after each live session?
+
+Partly. With Cotlet, your agent opens Events in your Maven course, checks that the recording is posted for students and drafts the announcement with the next session link for the Announcements channel. Nothing is posted until you say yes.
+
+Ask your agent: "Check that the recording of my last Maven session is posted and write the announcement with the next session link. Do not post it yet."
+
+As an API endpoint: Yes. Save the recording check as an endpoint in Cotlet and call it after each session from n8n, Make or Zapier.
+
+### Earnings and discount codes
+
+#### How can ChatGPT or Claude check my Maven earnings and payouts for each cohort?
+
+Yes. With Cotlet, your agent reads the Earnings page in your signed-in Maven account, which needs a School Admin role, and shows each cohort's paid enrollments, Maven's fee and what Stripe has paid out so far. It only reads and never pays anything.
+
+Ask your agent: "Show this cohort's paid enrollments, Maven's 10 percent fee and what Stripe has paid out so far, per cohort."
+
+As an API endpoint: Yes. Save the earnings read as an endpoint in Cotlet and call it on the first of each month from n8n, Make or a script.
+
+#### How can ChatGPT or Claude review my Maven discount codes and payment plans?
+
+Yes. With Cotlet, your agent opens Discount codes in your Maven course settings, lists the active codes with how many students used each and shows which cohort price may need a payment plan coupon. Nothing changes until you say yes.
+
+Ask your agent: "List my active Maven discount codes, how many students used each, and which cohort price needs a payment plan coupon."
+
 ## Questions from Maven users
 
 **Does Maven have an API?**
